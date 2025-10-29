@@ -1,0 +1,21 @@
+# TTS ve NLP için temel kütüphaneler
+torch>=2.0.0
+TTS>=0.22.0
+
+# Embedding ve benzerlik arama için
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Ses işleme için
+pydub>=0.25.1
+simpleaudio>=0.4.0
+
+# NLP için
+nltk>=3.8.0
+
+# Sayısal hesaplamalar için
+numpy>=1.24.0
+
+# Sistem ve dosya işlemleri (Python standart kütüphanesi)
+# json, os, pickle, time, subprocess, io, sys, threading - Bunlar Python'un standart kütüphaneleri
+
